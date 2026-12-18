@@ -142,7 +142,7 @@ LLM Grounded Answer
 ## 📦 Project Structure
 
 ```
-Medical_Chatbot/
+MEDI/
 ├── backend/
 │   ├── modules/
 │   │   ├── config.py                     # Central env config (keys, Pinecone, uploads)
@@ -168,6 +168,7 @@ Medical_Chatbot/
 │   │   ├── test_prescription_pipeline.py
 │   │   ├── test_api_endpoints.py
 │   │   └── run_all_tests.py
+│   ├── tests/ocr_evaluation_report.json  # Per-prescription OCR benchmark data
 │   ├── main.py
 │   ├── Dockerfile
 │   └── requirements.txt
@@ -186,9 +187,10 @@ Medical_Chatbot/
 │   ├── nginx.conf                       # API reverse proxy + SPA fallback
 │   └── package.json
 │
-├── docker-compose.yml                   # 🆕 One-command local stack
-├── render.yaml                          # 🆕 Render blueprint (deploy)
-└── .github/workflows/ci.yml             # 🆕 Lint + logic tests + optional live tests
+├── docker-compose.yml                   # One-command local stack
+├── pyproject.toml                       # Project metadata and dependencies
+├── render.yaml                          # Render blueprint (deploy)
+└── .github/workflows/ci.yml             # Lint + logic tests + optional live tests
 ```
 
 ---
@@ -243,7 +245,7 @@ files: <pdf_files>
 namespace: "medical_kb"
 ```
 
-### � Ask General Medical Question (RAG)
+### Ask General Medical Question (RAG)
 
 ```http
 POST /ask/
@@ -512,9 +514,9 @@ Built as an exploration of:
 
 ---
 
-## � License
+## License
 
-MIT License - See LICENSE file for details
+MIT License — see [LICENSE](LICENSE).
 
 ---
 
